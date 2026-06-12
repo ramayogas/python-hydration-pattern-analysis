@@ -1,7 +1,13 @@
 # Hydration Pattern Analysis
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=seaborn&logoColor=white)
+
 **Tool:** Python (Pandas · Matplotlib · Seaborn)  
 **Domain:** Health & Wellness  
-**Dataset:** *(add your dataset source and link here)*
+**Dataset:** [Daily Water Intake & Hydration Patterns Dataset — Sonal Shinde (Kaggle)](https://www.kaggle.com/datasets/sonalshinde123/daily-water-intake-and-hydration-patterns-dataset)
 
 ---
 
