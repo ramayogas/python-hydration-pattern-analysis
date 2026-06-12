@@ -4,6 +4,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=seaborn&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Ongoing-yellow?style=flat)
 
 **Tool:** Python (Pandas · Matplotlib · Seaborn)  
 **Domain:** Health & Wellness  
