@@ -25,7 +25,6 @@ Adequate hydration is linked to a range of health outcomes, yet individual water
 | **Daily intake distribution** | *(update with actual finding)* |
 | **Demographic pattern** | *(update with actual finding)* |
 | **Lifestyle correlation** | *(update with actual finding)* |
-| **Notable outliers** | *(update with actual finding)* |
 
 > 📝 *Update this table with your actual findings after analysis*
 
@@ -36,19 +35,12 @@ Adequate hydration is linked to a range of health outcomes, yet individual water
 1. What does the distribution of daily water intake look like across the dataset?
 2. Are there differences in hydration patterns across demographic groups (age, gender)?
 3. Do lifestyle factors (activity level, diet type) correlate with water intake?
-4. Are there identifiable outliers or anomalies worth investigating?
 
 ---
 
 ## Visualizations
 
 > 📸 *Output charts tersedia di folder `/notebooks` setelah notebook dijalankan*
-
-Charts produced:
-- Distribution plot: Daily water intake (histogram + KDE)
-- Box plot: Intake by demographic group
-- Correlation heatmap: Lifestyle factors vs water intake
-- Scatter plot: Activity level vs daily water intake
 
 ---
 
@@ -83,7 +75,8 @@ df.describe()
 ```
 python-hydration-pattern-analysis/
 ├── data/
-│   └── hydration_data.csv          # Dataset
+│   └── raw_Daily_Water_Intake.csv          # Dataset
+│   └── clean_Daily_Water_Intake.csv          # Dataset
 ├── notebooks/
 │   └── hydration_eda.ipynb         # Main analysis notebook
 └── README.md
