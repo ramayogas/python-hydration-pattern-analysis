@@ -4,7 +4,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=seaborn&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Ongoing-yellow?style=flat)
+![Status](https://img.shields.io/badge/Status-Finished-brightgreen?style=flat)
 
 **Tool:** Python (Pandas · Matplotlib · Seaborn)  
 **Domain:** Health & Wellness  
@@ -38,7 +38,8 @@ This project uses Python to explore hydration behavior through exploratory data 
 
 ## Visualizations
 
-> 📸 *Output charts tersedia di folder `reports/figure` and `reports/dashboard` setelah notebook dijalankan*
+> 📸 *Output charts can be found at `reports/dashboard snapshot` and `powerbi/python-hydration-pattern-analysis.pbix`*
+<img width="1274" height="717" alt="Screenshot 2026-08-23 230604" src="https://github.com/user-attachments/assets/b0754ec6-4cc7-4e1c-8df1-c8bf5738b58d" />
 
 ---
 
@@ -100,7 +101,9 @@ python-hydration-pattern-analysis/
 │   │      └── water_consumption_based_on_activities_gender.png
 │   │      └── water_distribution_by_agegroup_gender.png
 │   ├── dashboard snapshot/
-│   │      └── ongoing.png
+│   │      └── page 1.png
+│   │      └── page 2.png
+│   │      └── page 3.png
 │
 └── .gitignore
 └── README.md
